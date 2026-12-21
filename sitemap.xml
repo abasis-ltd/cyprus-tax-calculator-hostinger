@@ -244,6 +244,33 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://cyprustaxcalculator.abasis.ai/guides/tax-year-2027/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyprustaxcalculator.abasis.ai/guides/tax-year-2027/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cyprustaxcalculator.abasis.ai/el/guides/tax-year-2027/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://cyprustaxcalculator.abasis.ai/ru/guides/tax-year-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cyprustaxcalculator.abasis.ai/guides/tax-year-2027/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cyprustaxcalculator.abasis.ai/el/guides/tax-year-2027/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyprustaxcalculator.abasis.ai/guides/tax-year-2027/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cyprustaxcalculator.abasis.ai/el/guides/tax-year-2027/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://cyprustaxcalculator.abasis.ai/ru/guides/tax-year-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cyprustaxcalculator.abasis.ai/guides/tax-year-2027/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cyprustaxcalculator.abasis.ai/ru/guides/tax-year-2027/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyprustaxcalculator.abasis.ai/guides/tax-year-2027/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://cyprustaxcalculator.abasis.ai/el/guides/tax-year-2027/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://cyprustaxcalculator.abasis.ai/ru/guides/tax-year-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cyprustaxcalculator.abasis.ai/guides/tax-year-2027/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://cyprustaxcalculator.abasis.ai/guides/ir59/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://cyprustaxcalculator.abasis.ai/guides/ir59/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://cyprustaxcalculator.abasis.ai/el/guides/ir59/"/>

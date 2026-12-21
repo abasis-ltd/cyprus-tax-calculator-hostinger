@@ -63,6 +63,9 @@ The 2025 filing guide is hosted on taxendaxi.com in all three languages.
   list of common mistakes, Final Submit, paying in the Tax Portal, the 31 October 2026
   deadline and what late filing costs, and how to correct a return already filed.
 
+- [Salary in 2027 and the 2027 T.D.59](https://cyprustaxcalculator.abasis.ai/guides/tax-year-2027/):
+  the social insurance ceiling of €6,084 a month from 1 January 2027, the effect on
+  take-home pay, what stays as in 2026, and filling in the 2027 form for the employer.
 - [Form T.D.59, the employee declaration](https://cyprustaxcalculator.abasis.ai/guides/ir59/):
   what goes in each part, how the 2026 deductions are entered as one figure per category,
   how the relocation exemptions reach PAYE through it, and the cost of not filing one.
@@ -128,7 +131,7 @@ The 2025 filing guide is hosted on taxendaxi.com in all three languages.
 A public remote MCP server at https://api.abasis.ai/mcp (Streamable HTTP, no sign-in)
 gives AI assistants the calculator's own engine: `calculate_tax`,
 `calculate_gross_from_net`, `calculate_gross_from_employer_cost` and
-`compare_scenarios` support all 2025/2026 calculator options, including deductions,
+`compare_scenarios` support all 2025–2027 calculator options, including deductions,
 other income, self-employment and partial-year salary. `get_tax_return_template` and
 `calculate_return` calculate normalized annual returns for 2022–2026 with residency,
 foreign credits, validation issues and payment reconciliation. They accept explicitly
