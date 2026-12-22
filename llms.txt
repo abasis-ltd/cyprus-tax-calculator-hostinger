@@ -23,6 +23,11 @@ at its own path and carries the same content.
   income tax return filed in TAXISnet in 2026 and lists each figure against the
   TAXISnet field it goes into; the person checks the figures and files it themselves.
   Free, no account. Its own summary is at https://taxendaxi.com/llms.txt.
+- [Company tax calculator and form T.D.4](https://cyprustaxcalculator.abasis.ai/company-tax/):
+  corporation tax and special defence contribution of a Cyprus resident trading company
+  for 2025 or 2026, worked out in the browser from its accounts; for 2025 also a
+  line-by-line sheet for form T.D.4. The rules are still being reviewed, so the result
+  is for checking with an accountant. Also at /el/company-tax/ and /ru/company-tax/.
 
 ## Guides
 

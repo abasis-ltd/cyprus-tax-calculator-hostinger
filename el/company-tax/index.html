@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="el">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="/favicon-96.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" />
+  <meta name="theme-color" content="#ffffff" />
+  <!-- WebMCP origin trial for https://cyprustaxcalculator.abasis.ai, expires 2026-11-17 (Chrome 149–156). See docs/development/webmcp.md -->
+  <meta http-equiv="origin-trial" content="AjHFQotWGrYOP/SkWKuruJ27TqnL0jY3AICoKElzfk+JZSkmW26Xlh11RT8aGYilfvJ1LRFd0rCR97h5cV0F2QcAAABdeyJvcmlnaW4iOiJodHRwczovL2N5cHJ1c3RheGNhbGN1bGF0b3IuYWJhc2lzLmFpOjQ0MyIsImZlYXR1cmUiOiJXZWJNQ1AiLCJleHBpcnkiOjE3OTQ4NzM2MDB9" />
+  <script>
+    (function () {
+      try {
+        // A theme picked with the toggle (useTheme.ts, key 'theme') wins over the OS.
+        var stored = null;
+        try { stored = window.localStorage.getItem('theme'); } catch (e) {}
+        var dark = stored === 'dark' || (stored !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.classList.toggle('dark', dark);
+        document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', dark ? '#0e0e0e' : '#ffffff');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="apple-touch-icon" href="/pwa-192x192.png" />
+
+  <!-- SEO Meta Tags -->
+  <title>Υπολογισμός εταιρικού φόρου Κύπρου 2025–2026 και έντυπο Τ.Φ.4</title>
+  <meta name="description"
+    content="Υπολογίστε τον εταιρικό φόρο και την έκτακτη αμυντική εισφορά κυπριακής εταιρείας για το 2025 ή το 2026 από τις οικονομικές καταστάσεις. Για το 2025 παίρνετε και φύλλο γραμμή προς γραμμή για το Τ.Φ.4. Δωρεάν, χωρίς λογαριασμό." />
+  <meta name="keywords"
+    content="Cyprus Tax Calculator 2026, Cyprus Tax Reform, Net Salary Cyprus, Newcomer Exemption 50%, Tax Bands 2026, GESY, Social Insurance, Cyprus Income Tax" />
+  <meta name="author" content="Abasis.AI" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://cyprustaxcalculator.abasis.ai/el/company-tax/" />
+  
+  
+  
+  
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Cyprus Tax Calculator" />
+  <meta property="og:url" content="https://cyprustaxcalculator.abasis.ai/el/company-tax/" />
+  <meta property="og:title" content="Υπολογισμός εταιρικού φόρου Κύπρου 2025–2026 και έντυπο Τ.Φ.4" />
+  <meta property="og:description"
+    content="Υπολογίστε τον εταιρικό φόρο και την έκτακτη αμυντική εισφορά κυπριακής εταιρείας για το 2025 ή το 2026 από τις οικονομικές καταστάσεις. Για το 2025 παίρνετε και φύλλο γραμμή προς γραμμή για το Τ.Φ.4. Δωρεάν, χωρίς λογαριασμό." />
+  <meta property="og:image" content="https://cyprustaxcalculator.abasis.ai/social/el/company-tax-v2.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:alt" content="Υπολογισμός εταιρικού φόρου Κύπρου 2025–2026 και έντυπο Τ.Φ.4" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://cyprustaxcalculator.abasis.ai/el/company-tax/" />
+  <meta name="twitter:title" content="Υπολογισμός εταιρικού φόρου Κύπρου 2025–2026 και έντυπο Τ.Φ.4" />
+  <meta name="twitter:description"
+    content="Υπολογίστε τον εταιρικό φόρο και την έκτακτη αμυντική εισφορά κυπριακής εταιρείας για το 2025 ή το 2026 από τις οικονομικές καταστάσεις. Για το 2025 παίρνετε και φύλλο γραμμή προς γραμμή για το Τ.Φ.4. Δωρεάν, χωρίς λογαριασμό." />
+  <meta name="twitter:image" content="https://cyprustaxcalculator.abasis.ai/social/el/company-tax-v2.jpg" />
+  <meta name="twitter:image:alt" content="Υπολογισμός εταιρικού φόρου Κύπρου 2025–2026 και έντυπο Τ.Φ.4" />
+
+  <script type="application/ld+json" id="page-schema">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://cyprustaxcalculator.abasis.ai/el/company-tax/#app","name":"Υπολογισμός εταιρικού φόρου Κύπρου 2025–2026 και έντυπο Τ.Φ.4","description":"Υπολογίστε τον εταιρικό φόρο και την έκτακτη αμυντική εισφορά κυπριακής εταιρείας για το 2025 ή το 2026 από τις οικονομικές καταστάσεις. Για το 2025 παίρνετε και φύλλο γραμμή προς γραμμή για το Τ.Φ.4. Δωρεάν, χωρίς λογαριασμό.","url":"https://cyprustaxcalculator.abasis.ai/el/company-tax/","inLanguage":"el","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Abasis.AI","url":"https://abasis.ai"}}</script>
+  <script type="module" crossorigin src="/assets/index-SIAgf9eK.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-67uHBlim.css">
+  <meta name="app-revision" content="644b1f1925ccc3ff7b844990893d67e4bebbf5f0">
+  
+<link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script><link rel="alternate" hreflang="en" href="https://cyprustaxcalculator.abasis.ai/company-tax/">
+<link rel="alternate" hreflang="el" href="https://cyprustaxcalculator.abasis.ai/el/company-tax/">
+<link rel="alternate" hreflang="ru" href="https://cyprustaxcalculator.abasis.ai/ru/company-tax/">
+<link rel="alternate" hreflang="x-default" href="https://cyprustaxcalculator.abasis.ai/company-tax/">
+</head>
+
+<body>
+  <div id="root"><div class="min-h-dvh bg-slate-50 dark:bg-slate-950 py-6 px-3 sm:px-6 print:bg-white print:p-0"><div class="mx-auto w-full max-w-7xl"><div class="mb-4 flex flex-wrap items-center justify-between gap-3 print:hidden"><a href="/el/" class="inline-flex items-center gap-1 text-xs font-semibold text-indigo-700 dark:text-indigo-400 hover:underline"><span aria-hidden="true">←</span> Στον υπολογιστή μισθού</a><div class="flex min-w-0 max-w-full items-center gap-3"><nav aria-label="Ιστότοπος" class="flex items-center gap-x-3 print:hidden flex-wrap min-w-0"><a href="/el/" class="text-[13px] font-medium text-slate-500 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-indigo-300">Υπολογιστής</a><a href="/el/company-tax/" aria-current="page" class="text-[13px] font-medium text-indigo-700 dark:text-indigo-300">Εταιρικός φόρος</a><a href="https://taxendaxi.com/el/" class="text-[13px] font-medium text-slate-500 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-indigo-300">Δήλωση</a><a href="https://taxendaxi.com/el/redact/" class="text-[13px] font-medium text-slate-500 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-indigo-300">Απόκρυψη PDF</a><a href="/el/guides/" class="text-[13px] font-medium text-slate-500 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-indigo-300">Οδηγοί</a><a href="/el/examples/" class="text-[13px] font-medium text-slate-500 dark:text-slate-400 hover:text-indigo-700 dark:hover:text-indigo-300">Παραδείγματα</a></nav><div class="relative"><button type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="EL · Γλώσσα: Ελληνικά" class="flex min-h-11 items-center gap-1.5 px-3 py-2 text-sm font-medium text-slate-700 dark:text-slate-200 bg-white/50 dark:bg-slate-800/50 hover:bg-white/80 dark:hover:bg-slate-700/80 rounded-lg transition-colors border border-transparent hover:border-slate-200 dark:hover:border-slate-600"><span class="font-semibold tracking-wide">EL</span></button></div><button type="button" title="Εναλλαγή Θέματος" aria-label="Εναλλαγή Θέματος" class="h-9 w-9 inline-flex items-center justify-center rounded-lg text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button></div></div><div class="company-tax"><a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a><header class="top no-print"><button type="button" class="brand">Εταιρικός φόρος <span>2025</span></button><p class="saved" role="status"></p><details class="menu"><summary class="btn">Αρχείο</summary><div class="menu-list"><button type="button">Αποθήκευση σε αρχείο</button><button type="button">Άνοιγμα αρχείου</button><button type="button">Άνοιγμα παραδείγματος</button><button type="button" class="is-red">Διαγραφή όλων</button></div></details><input accept=".json,application/json" hidden="" type="file"></header><div class="banners no-print"></div><div class="layout at-start"><main id="main"><h1 tabindex="-1">Υπολογίστε τον φόρο της κυπριακής εταιρείας σας για το 2025</h1><div class="start"><p class="start-lead">Καταχωρίστε τα ποσά από τους λογαριασμούς της εταιρείας και απαντήστε στις φορολογικές ερωτήσεις. Θα δείτε τον φόρο, τον λόγο κάθε τροποποίησης και ένα φύλλο με το οποίο ο λογιστής σας θα συμπληρώσει το Τ.Φ.4.</p><fieldset class="field answer"><legend class="field-label"><span>Φορολογικό έτος</span><span class="help">Κάθε έτος έχει δικό του προσχέδιο. Δεν χάνεται τίποτα όταν αλλάζετε έτος.</span></legend><div class="field-input"><div class="choices"><label class="choice"><input type="radio" value="2025" checked="" name="year"><span>2025</span></label><label class="choice"><input type="radio" value="2026" name="year"><span>2026</span></label></div></div></fieldset><div class="actions"><button type="button" class="btn btn-main">Έναρξη</button><button type="button" class="btn">Άνοιγμα αρχείου</button><button type="button" class="btn">Άνοιγμα παραδείγματος</button></div><section class="block" aria-labelledby="dates"><h2 id="dates">Ημερομηνίες για το 2025</h2><dl class="dates"><div><dt>Ο φόρος έπρεπε να πληρωθεί έως</dt><dd>1 Αυγούστου 2026 <span class="help">Η ημερομηνία πέρασε. Μπορεί να υπάρχουν τόκοι και επιβαρύνσεις.</span></dd></div><div><dt>Η δήλωση υποβάλλεται έως</dt><dd>31 Μαρτίου 2027</dd></div></dl></section><section class="block" aria-labelledby="before"><h2 id="before">Πριν βασιστείτε στο αποτέλεσμα</h2><ul class="notices"><li><strong>Οι λογαριασμοί πρέπει να έχουν ελεγχθεί ή επισκοπηθεί.</strong> Αυτό το κάνει αδειούχος ελεγκτής. Η εφαρμογή δεν αντικαθιστά τον έλεγχο ή την επισκόπηση.</li><li><strong>Το Μέρος 8 του Τ.Φ.4 δεν το συμπληρώνετε εσείς.</strong> Το συμπληρώνει ο ελεγκτής ή ο φορολογικός σύμβουλος.</li><li><strong>Οι κανόνες υπολογισμού βρίσκονται ακόμη υπό έλεγχο.</strong> Ζητήστε από τον λογιστή σας να ελέγξει το αποτέλεσμα πριν πληρώσετε ή υποβάλετε.</li></ul></section><section class="block" aria-labelledby="need"><h2 id="need">Τι θα χρειαστείτε</h2><p>Τους λογαριασμούς του 2025, το προηγούμενο Τ.Φ.4, τον κατάλογο παγίων, και τις ημερομηνίες και τα ποσά φόρου που πληρώθηκαν.</p></section><section class="block" aria-labelledby="fits"><h2 id="fits">Για ποιον είναι</h2><p>Για ιδιωτική εταιρεία, φορολογικό κάτοικο Κύπρου, με εμπόριο ή υπηρεσίες και λογαριασμούς σε ευρώ για το ημερολογιακό έτος 2025. Στο δεύτερο βήμα ελέγχουμε αν υπάρχει περίπτωση που η εφαρμογή δεν υπολογίζει.</p></section><p class="help">Όλα μένουν σε αυτόν τον browser. Τίποτα από όσα καταχωρίζετε δεν αποστέλλεται. Για να δώσετε τα στοιχεία στον λογιστή, αποθηκεύστε τα σε αρχείο.</p></div></main></div><div class="toast no-print" role="status"></div></div></div></div></div>
+</body>
+
+</html>
