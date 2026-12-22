@@ -77,3 +77,12 @@
   ExpiresByType image/png "access plus 1 year"
   ExpiresByType image/svg+xml "access plus 1 year"
 </IfModule>
+
+# These names stay the same from release to release, so a browser or the CDN has to ask
+# whether they changed. Without this the host lets the CDN keep sw.js for 7 days, and a
+# returning visitor's service worker goes on serving the release it was installed with.
+<IfModule mod_headers.c>
+  <FilesMatch "(\.html|^sw\.js|^registerSW\.js|^manifest\.webmanifest)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
